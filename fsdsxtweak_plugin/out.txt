@@ -1,0 +1,25 @@
+Found dictionary file: F:\FSDS_V3.5\my_modeldef.xml
+OutputFile: F:\FSDS_V3.5\_exterior.MDL
+Output file after modification: F:\FSDS_V3.5\_exterior.MDL
+Creating output MDL file: F:\FSDS_V3.5\_exterior.MDL
+CRASHTREE no granularity specified
+CRASHTREE completed in 00:00:00.1716000
+warning : Removing Fresnel effect from specular because specular is not set in this material (base specular or specular map)
+<!-- ++++ Processing Animation : rudder_percent_key ++++ -->
+<!-- ++++ Processing Animation : r_aileron_key ++++ -->
+<!-- ++++ Processing Animation : l_aileron_key ++++ -->
+<!-- ++++ Processing Animation : l_flap_percent_key ++++ -->
+<!-- ++++ Processing Animation : r_flap_percent_key ++++ -->
+<!-- ++++ Processing Animation : elevator_percent_key ++++ -->
+<!-- ++++ Processing Animation : r_gear ++++ -->
+<!-- ++++ Processing Animation : l_gear ++++ -->
+<!-- ++++ Processing Animation : c_gear ++++ -->
+<!-- ++++ Processing Animation : c_tire_still_key ++++ -->
+<!-- ++++ Processing Animation : c_tire_blurred_key ++++ -->
+<!-- ++++ Processing Animation : door_0 ++++ -->
+<!-- ++++ Processing Animation : lever_stick_l_r ++++ -->
+<!-- ++++ Processing Animation : lever_pedals_l_r ++++ -->
+<!-- ++++ Processing Animation : prop0_blurred ++++ -->
+<!-- ++++ Processing Animation : prop1_blurred ++++ -->
+<!-- ++++ Processing Animation : p0slow ++++ -->
+<!-- ++++ Processing Animation : p1slow ++++ -->
